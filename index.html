@@ -1,32 +1,202 @@
 <!DOCTYPE html>
-<html class="theme-auto" lang="pt-BR">
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <title>Açaí no Grau Garanhuns</title>
-  <meta name="description" content="Peça o melhor açaí de Garanhuns! Delivery e retirada todos os dias das 13h às 22h.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="container">
-    <div class="column">
-      <img class="avatar avatar--rounded" src="https://api.imenuapp.com.br/storage/v1/object/public/restaurant-logos/6c20be0c-a970-42e4-b5ab-0e931b8f68f5-cropped-logo.webp" alt="Logo Açaí no Grau Garanhuns">
-      <h1>Açaí no Grau Garanhuns</h1>
-      <p>Peça pelo nosso cardápio próprio com desconto! 💜<br>Aberto todos os dias das 13h às 22h.</p>
-      
-      <div class="button-stack" role="navigation">
-        <a class="button button-shop" href="https://imenuapp.com.br/acainograugaranhuns" target="_blank" rel="noopener">Cardápio Próprio</a>
-        <a class="button button-whatsapp" href="https://wa.me/message/JNQJ4VAIQKKHL1" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="button button-default" href="https://www.ifood.com.br/delivery/garanhuns-pe/acai-no-grau-garanhuns---premium-heliopolis" target="_blank" rel="noopener">iFood</a>
-        <a class="button button-default" href="https://oia.99app.com/dlp9/25ZOif?area=BR" target="_blank" rel="noopener">99Food</a>
-        <a class="button button-map" href="https://maps.app.goo.gl/wmnXSgWcNpPLpm6y9" target="_blank" rel="noopener">Google Maps (Av. Júlio Brasileiro, 1395)</a>
-        <a class="button button-instagram" href="https://www.instagram.com/acainograugaranhuns" target="_blank" rel="noopener">Instagram (@acainograugaranhuns)</a>
-      </div>
-      
-      <footer>
-        <p>© 2026 Açaí no Grau Garanhuns</p>
-      </footer>
-    </div>
-  </div>
-</body>
-</html>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Açaí no Grau Garanhuns | Links Oficiais</title>
+  <meta name="description" content="Peça pelo nosso cardápio próprio com desconto! Aberto todos os dias das 13h às 22h em Garanhuns - PE.">
+  
+  <!-- Fontes do Google (Poppins e Montserrat para estilo moderno de franquia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Ícones FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --purple-dark: #2a0845;
+      --purple-main: #4a148c;
+      --purple-light: #6a1b9a;
+      --gold-main: #ffc107;
+      --gold-hover: #ffca28;
+      --text-white: #ffffff;
+      --text-muted: #e2d4f0;
+      --card-bg: rgba(255, 255, 255, 0.08);
+      --card-border: rgba(255, 255, 255, 0.16);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(160deg, var(--purple-main) 0%, var(--purple-dark) 100%);
+      color: var(--text-white);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Cabeçalho com Banner e Logo Sobreposta */
+    .header-wrapper {
+      width: 100%;
+      position: relative;
+      margin-bottom: 58px;
+    }
+
+    .banner {
+      width: 100%;
+      height: 165px;
+      border-radius: 0 0 24px 24px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #380b6e, #1f0536);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      border-bottom: 3px solid var(--gold-main);
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .logo-container {
+      position: absolute;
+      bottom: -48px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      background-color: var(--purple-dark);
+      border: 4px solid var(--gold-main);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Identidade e Subtítulo */
+    .brand-info {
+      text-align: center;
+      margin-bottom: 24px;
+      padding: 0 8px;
+    }
+
+    .brand-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.45rem;
+      letter-spacing: -0.3px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .verified-badge {
+      color: var(--gold-main);
+      font-size: 1rem;
+    }
+
+    .brand-subtitle {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .brand-subtitle strong {
+      color: var(--gold-main);
+      font-weight: 600;
+    }
+
+    /* Botões de Ação */
+    .links-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 32px;
+    }
+
+    .btn-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--text-white);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-link:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.14);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-link:active {
+      transform: scale(0.98);
+    }
+
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .btn-text-group {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .btn-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+      line-height: 1.25;
+    }
+
+    .btn-desc {
