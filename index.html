@@ -1,72 +1,58 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Açaí no Grau Garanhuns | Links Oficiais</title>
-  <meta name="description" content="Peça pelo nosso cardápio próprio com desconto! Aberto todos os dias das 13h às 22h em Garanhuns - PE.">
-  
-  <!-- Fontes do Google -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Açaí no Grau Garanhuns</title>
+  <meta name="description" content="Peça pelo nosso cardápio próprio com desconto! Aberto todos os dias das 13h às 22h.">
+
+  <!-- Fonte padrão limpa estilo LittleLink -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   
-  <!-- Ícones FontAwesome -->
+  <!-- Ícones -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <style>
-    :root {
-      --purple-dark: #2a0845;
-      --purple-main: #4a148c;
-      --purple-light: #6a1b9a;
-      --gold-main: #ffc107;
-      --gold-hover: #ffca28;
-      --text-white: #ffffff;
-      --text-muted: #e2d4f0;
-      --card-bg: rgba(255, 255, 255, 0.08);
-      --card-border: rgba(255, 255, 255, 0.16);
+    /* Reset e Base estilo LittleLink */
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
+    html {
+      font-size: 16px;
     }
 
     body {
-      font-family: 'Poppins', sans-serif;
-      background: linear-gradient(160deg, var(--purple-main) 0%, var(--purple-dark) 100%);
-      color: var(--text-white);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 0 16px 40px;
+      margin: 0;
+      padding: 0;
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #2a0845;
+      background-image: linear-gradient(180deg, #4a148c 0%, #2a0845 100%);
+      background-attachment: fixed;
+      color: #ffffff;
+      text-align: center;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
 
+    /* Container Principal Centralizado */
     .container {
       width: 100%;
-      max-width: 480px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 0 20px 48px 20px;
     }
 
-    /* Cabeçalho com Banner e Logo Sobreposta */
-    .header-wrapper {
-      width: 100%;
-      position: relative;
-      margin-bottom: 58px;
-    }
-
+    /* Banner no Topo */
     .banner {
       width: 100%;
-      height: 165px;
-      border-radius: 0 0 24px 24px;
+      height: 160px;
+      background-color: #380b6e;
+      border-radius: 0 0 16px 16px;
       overflow: hidden;
-      background: linear-gradient(135deg, #380b6e, #1f0536);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-      border-bottom: 3px solid var(--gold-main);
+      border-bottom: 3px solid #ffc107;
     }
 
     .banner img {
@@ -76,11 +62,57 @@
       display: block;
     }
 
-    .logo-container {
-      position: absolute;
-      bottom: -48px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 104px;
-      height: 104px;
-      border-radius
+    /* Avatar / Logo Redonda estilo LittleLink */
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: -56px;
+      margin-bottom: 16px;
+      border: 4px solid #ffc107;
+      background-color: #2a0845;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Título e Bio */
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin: 0 0 8px 0;
+      color: #ffffff;
+    }
+
+    p.bio {
+      font-size: 0.95rem;
+      color: #f3e5f5;
+      margin: 0 auto 28px auto;
+      max-width: 440px;
+    }
+
+    p.bio strong {
+      color: #ffc107;
+    }
+
+    /* Botões Padrão LittleLink */
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 420px;
+      min-height: 52px;
+      margin: 0 auto 14px auto;
+      padding: 12px 20px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px
