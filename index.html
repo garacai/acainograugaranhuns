@@ -6,7 +6,7 @@
   <title>Açaí no Grau Garanhuns</title>
   <meta name="description" content="Peça pelo nosso cardápio próprio com desconto! Aberto todos os dias das 13h às 22h.">
 
-  <!-- Fonte padrão limpa estilo LittleLink -->
+  <!-- Fonte -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -15,29 +15,22 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <style>
-    /* Reset e Base estilo LittleLink */
     *, *::before, *::after {
       box-sizing: border-box;
-    }
-
-    html {
-      font-size: 16px;
     }
 
     body {
       margin: 0;
       padding: 0;
-      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: 'Open Sans', sans-serif;
       background-color: #2a0845;
       background-image: linear-gradient(180deg, #4a148c 0%, #2a0845 100%);
       background-attachment: fixed;
       color: #ffffff;
       text-align: center;
       line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
     }
 
-    /* Container Principal Centralizado */
     .container {
       width: 100%;
       max-width: 600px;
@@ -45,7 +38,6 @@
       padding: 0 20px 48px 20px;
     }
 
-    /* Banner no Topo */
     .banner {
       width: 100%;
       height: 160px;
@@ -62,7 +54,6 @@
       display: block;
     }
 
-    /* Avatar / Logo Redonda estilo LittleLink */
     .avatar {
       width: 112px;
       height: 112px;
@@ -77,7 +68,6 @@
       z-index: 2;
     }
 
-    /* Título e Bio */
     h1 {
       font-size: 1.5rem;
       font-weight: 800;
@@ -96,7 +86,6 @@
       color: #ffc107;
     }
 
-    /* Botões Padrão LittleLink */
     .button {
       display: flex;
       align-items: center;
@@ -115,4 +104,140 @@
     }
 
     .button:hover {
-      transform: translateY(-2px
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .button i {
+      margin-right: 10px;
+      font-size: 1.2rem;
+    }
+
+    .button-cardapio {
+      background-color: #ffc107;
+      color: #2a0845;
+      box-shadow: 0 4px 12px rgba(255, 193, 7, 0.35);
+    }
+
+    .button-whatsapp { background-color: #25D366; color: #ffffff; }
+    .button-ifood { background-color: #EA1D2C; color: #ffffff; }
+    .button-99food { background-color: #FFCC00; color: #1f1f1f; }
+    .button-maps { background-color: #ffffff; color: #2a0845; }
+    .button-instagram { background-color: #E1306C; color: #ffffff; }
+
+    .vitrine {
+      max-width: 420px;
+      margin: 32px auto 24px auto;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .vitrine h2 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #ffc107;
+      margin: 0 0 14px 0;
+      text-transform: uppercase;
+    }
+
+    .vitrine-grid {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    .vitrine-item {
+      flex: 1;
+      background-color: #3b0d73;
+      border: 1px solid rgba(255, 193, 7, 0.4);
+      border-radius: 8px;
+      padding: 12px 8px;
+      text-decoration: none;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .vitrine-item:hover {
+      border-color: #ffc107;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: #d1c4e9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="banner">
+      <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=800&q=80" alt="Banner">
+    </div>
+
+    <img class="avatar" src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=300&q=80" alt="Logo">
+
+    <h1>Açaí no Grau Garanhuns</h1>
+    <p class="bio">
+      Peça pelo nosso cardápio próprio com desconto! 💜<br>
+      <strong>Aberto todos os dias das 13h às 22h.</strong>
+    </p>
+
+    <a class="button button-cardapio" href="https://imenuapp.com.br" target="_blank" rel="noopener">
+      <i class="fa-solid fa-bag-shopping"></i> Cardápio Próprio
+    </a>
+
+    <a class="button button-whatsapp" href="https://wa.me" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> Pedir pelo WhatsApp
+    </a>
+
+    <a class="button button-ifood" href="https://ifood.com.br" target="_blank" rel="noopener">
+      <i class="fa-solid fa-utensils"></i> Pedir pelo iFood
+    </a>
+
+    <a class="button button-99food" href="https://99app.com" target="_blank" rel="noopener">
+      <i class="fa-solid fa-motorcycle"></i> Pedir pelo 99Food
+    </a>
+
+    <a class="button button-maps" href="https://goo.gl" target="_blank" rel="noopener">
+      <i class="fa-solid fa-location-dot"></i> Como Chegar (Heliópolis)
+    </a>
+
+    <a class="button button-instagram" href="https://instagram.com" target="_blank" rel="noopener">
+      <i class="fa-brands fa-instagram"></i> @acainograugaranhuns
+    </a>
+
+    <div class="vitrine">
+      <h2>🔥 Mais Pedidos</h2>
+      <div class="vitrine-grid">
+        <a class="vitrine-item" href="https://imenuapp.com.br" target="_blank" rel="noopener">
+          <span style="font-size:1.5rem;">🥣</span>
+          <span style="font-size:0.8rem; font-weight:700; margin:4px 0;">Tigela 300g</span>
+          <span style="font-size:0.85rem; font-weight:800; color:#ffc107;">R$ 20,90</span>
+        </a>
+
+        <a class="vitrine-item" href="https://imenuapp.com.br" target="_blank" rel="noopener">
+          <span style="font-size:1.5rem;">🥤</span>
+          <span style="font-size:0.8rem; font-weight:700; margin:4px 0;">Shake Açaí</span>
+          <span style="font-size:0.85rem; font-weight:800; color:#ffc107;">R$ 21,90</span>
+        </a>
+
+        <a class="vitrine-item" href="https://imenuapp.com.br" target="_blank" rel="noopener">
+          <span style="font-size:1.5rem;">🍨</span>
+          <span style="font-size:0.8rem; font-weight:700; margin:4px 0;">Pote 930ml</span>
+          <span style="font-size:0.85rem; font-weight:800; color:#ffc107;">R$ 40,00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer">
+      Av. Júlio Brasileiro, 1395 - Heliópolis, Garanhuns - PE
+    </div>
+
+  </div>
+
+</body>
+</html>
